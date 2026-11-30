@@ -1,10 +1,10 @@
 {
-  "versionCode": 60,
-  "versionName": "2.41.0-nav8",
+  "versionCode": 62,
+  "versionName": "2.43.0-somfirme",
   "packageName": "br.com.adcomintegrada.adcar.aura",
-  "apk": "AD-Car-Aura-2.41.0-nav8.apk",
-  "sha256": "3129acd4c945bea652516621c4b6eda8e535d12fe43a47cc7ca70bc6d9181042",
-  "sizeBytes": 49553432,
-  "date": "2026-11-24",
-  "notes": "Mapa: Navigation SDK do Google atualizado para a 8.1.0 (a mais nova). Durante a rota o trecho a frente ja vai sendo baixado (ajuda em queda de sinal na serra). Aviso claro quando o Google demora para calcular a rota. Na primeira abertura o Google mostra de novo o aviso da Navegacao: toque em OK com o carro parado."
+  "apk": "AD-Car-Aura-2.43.0-somfirme.apk",
+  "sha256": "c361e3a7aaabce65dca7aed8e0cabae3bc7b81506feb15901075934800607a43",
+  "sizeBytes": 49574824,
+  "date": "2026-11-30",
+  "notes": "Som firme: o Aura agora vigia a musica o tempo todo. Se o sinal cai, a radio online e o YouTube Music/Spotify voltam sozinhos assim que a internet volta (sem precisar tocar em nada); se a radio travar sem dados por 20 s, ela recomeca e alterna para o endereco reserva. Aviso da navegacao ou ligacao nao derruba mais a reserva da radio, e se o sistema nao devolver o som em 25 s o Aura pega de volta. So pausa de verdade quando voce pausa.\nInclui a 2.42: YouTube Music como musica principal (busca, voz, atalhos, playlists), interface em escala nativa de 150% e mapa dividindo a tela meio a meio."
 }
